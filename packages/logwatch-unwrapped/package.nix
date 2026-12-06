@@ -14,10 +14,10 @@
 }:
 let
   # For unstable versions: set rev not-null, for stable versions: set tag not-null
-  rev = "cbef7a8edac078e725dde141d062263d37623a07";
+  rev = "40f00daa994d5720de994a8629c2df56bcf803cc";
   tag = null;
-  date = "2026-11-20";
-  hash = "sha256-GES9ddKTaOgVvGLQ9CE4vwr8Pb3Ax5MAQHYQ96sfsuE=";
+  date = "2026-11-30";
+  hash = "sha256-oCphp3HsXjBMxfZXZSAVrROeXXwrJhZZrBFaNfvanFY=";
 in
 stdenvNoCC.mkDerivation {
   pname = "logwatch";
